@@ -142,7 +142,8 @@ For more details, please see my <a href="assets/Haoyang_Li_CV_latest.pdf" target
 
 ## News
 
-- **[Nov 2026]** I presented our work, **[Theory-Informed Generative Agents for Modeling Human Mobility](assets/files/Informs%202026_TIMA_Haoyang%20Li.pdf)**, at the [2026 INFORMS Annual Meeting](https://meetings.informs.org/wordpress/annual/) in San Francisco! It was my first time visiting San Francisco, and I also visit **Stanford University** and **UC Berkeley**!
+- **[Dec 2026]** Our paper, **[Markets, Not Planners: Decentralized Orchestration of LLM Agents with Private Information](https://arxiv.org/abs/2608.23867)**, has been accepted to **[ICLR 2027](https://openreview.net/forum?id=cm9AfLxwbm&noteId=3Jb06zqKQa)**!
+- **[Nov 2026]** I presented our work, **[Theory-Informed Generative Agents for Human Mobility Modeling](assets/files/Informs%202026_TIMA_Haoyang%20Li.pdf)**, at the [2026 INFORMS Annual Meeting](https://meetings.informs.org/wordpress/annual/) in San Francisco! It was my first time visiting San Francisco, and I also visit **Stanford University** and **UC Berkeley**!
 - **[Aug 2026]** I arrived in Charlottesville!
 
 <!--
